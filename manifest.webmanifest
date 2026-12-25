@@ -1,0 +1,16 @@
+{
+  "name": "Cranberries Fantasy Football \u00b7 League History Archive",
+  "short_name": "Cranberries Lore",
+  "description": "Official 2011\u20132026 league standings, Career Dossiers, Rivalry Matrix, Playoff Brackets & Team Name Museum.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1c1c1c",
+  "theme_color": "#1c1c1c",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
